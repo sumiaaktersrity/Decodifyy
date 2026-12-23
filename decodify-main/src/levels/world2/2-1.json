@@ -1,0 +1,223 @@
+{
+  "id": "2-1",
+  "world": 2,
+  "name": "Void Drift",
+  "theme": "space",
+  "playerStart": {
+    "x": 2,
+    "y": 13
+  },
+  "legend": {
+    "#": "solid",
+    "=": "oneway",
+    "^": "spike",
+    "S": "spring"
+  },
+  "hint": "Aim with arrows / WASD and press C or K to hurl a Space Rock. Numpad 8/2 aim up or down without jumping. Drones take 2 hits.",
+  "briefing": {
+    "objective": "Cross the drifting void and reach the exit portal.",
+    "steps": [
+      "Your Sword is gone. You now have a Gravity Gun: press C or K to hurl the nearest glowing Space Rock.",
+      "Hold an arrow / WASD direction and press C or K to aim the rock that way. Combine directions to shoot diagonally; Numpad 8/2 aim straight up/down without jumping.",
+      "Void Drones cannot be stomped. Each one takes 2 rock hits to destroy.",
+      "A used rock reappears at its glowing spot after about 3 seconds, so you will never run out."
+    ],
+    "tips": [
+      "Stay close to a rock: the Gravity Gun only reaches rocks that are near you.",
+      "Collect coins, and find the hidden diamond."
+    ]
+  },
+  "map": [
+    "......................................................................",
+    "......................................................................",
+    "......................................................................",
+    "......................................................................",
+    "......................................................................",
+    "......................................................................",
+    "...................................====...............................",
+    "......................................................................",
+    ".............................===......................................",
+    "......................................................................",
+    "...............====.................................====..............",
+    "......................................................................",
+    "........====...............................====.......................",
+    "......................................................................",
+    ".....................^^.....S..................^^.....................",
+    "##################...###################...###########################",
+    "##################...###################...###########################"
+  ],
+  "objects": [
+    {
+      "type": "npc.crew",
+      "x": 5,
+      "y": 14,
+      "name": "Nova",
+      "lines": [
+        "Welcome to Outer Space! Use C or K to hurl space rocks!",
+        "Rocks respawn at their anchor every 3 seconds!"
+      ]
+    },
+    {
+      "type": "coin",
+      "x": 9,
+      "y": 11
+    },
+    {
+      "type": "coin",
+      "x": 10,
+      "y": 11
+    },
+    {
+      "type": "coin",
+      "x": 16,
+      "y": 9
+    },
+    {
+      "type": "coin",
+      "x": 17,
+      "y": 9
+    },
+    {
+      "type": "coin",
+      "x": 25,
+      "y": 14
+    },
+    {
+      "type": "coin",
+      "x": 26,
+      "y": 14
+    },
+    {
+      "type": "coin",
+      "x": 44,
+      "y": 11
+    },
+    {
+      "type": "coin",
+      "x": 45,
+      "y": 11
+    },
+    {
+      "type": "coin",
+      "x": 53,
+      "y": 9
+    },
+    {
+      "type": "coin",
+      "x": 54,
+      "y": 9
+    },
+    {
+      "type": "diamond",
+      "x": 36,
+      "y": 5
+    },
+    {
+      "type": "checkpoint",
+      "x": 39,
+      "y": 14,
+      "id": "2-1-cp1"
+    },
+    {
+      "type": "spaceRock",
+      "x": 12,
+      "y": 14
+    },
+    {
+      "type": "spaceRock",
+      "x": 31,
+      "y": 14
+    },
+    {
+      "type": "spaceRock",
+      "x": 51,
+      "y": 14
+    },
+    {
+      "type": "enemy.voidDrone",
+      "x": 18,
+      "y": 12
+    },
+    {
+      "type": "enemy.voidDrone",
+      "x": 36,
+      "y": 12
+    },
+    {
+      "type": "enemy.voidDrone",
+      "x": 58,
+      "y": 12
+    },
+    {
+      "type": "enemy.voidDrone",
+      "x": 10,
+      "y": 10
+    },
+    {
+      "type": "enemy.voidDrone",
+      "x": 24,
+      "y": 11
+    },
+    {
+      "type": "enemy.voidDrone",
+      "x": 28,
+      "y": 9
+    },
+    {
+      "type": "enemy.voidDrone",
+      "x": 42,
+      "y": 10
+    },
+    {
+      "type": "enemy.voidDrone",
+      "x": 47,
+      "y": 12
+    },
+    {
+      "type": "enemy.voidDrone",
+      "x": 52,
+      "y": 9
+    },
+    {
+      "type": "enemy.voidDrone",
+      "x": 63,
+      "y": 11
+    },
+    {
+      "type": "enemy.voidDrone",
+      "x": 66,
+      "y": 10
+    },
+    {
+      "type": "spaceRock",
+      "x": 26,
+      "y": 14
+    },
+    {
+      "type": "spaceRock",
+      "x": 44,
+      "y": 14
+    },
+    {
+      "type": "spaceRock",
+      "x": 61,
+      "y": 14
+    },
+    {
+      "type": "spaceRock",
+      "x": 35,
+      "y": 14
+    },
+    {
+      "type": "checkpoint",
+      "x": 57,
+      "y": 14,
+      "id": "2-1-cp2"
+    },
+    {
+      "type": "goal",
+      "x": 67,
+      "y": 14
+    }
+  ]
+}

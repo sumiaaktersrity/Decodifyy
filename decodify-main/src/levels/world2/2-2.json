@@ -1,0 +1,228 @@
+{
+  "id": "2-2",
+  "world": 2,
+  "name": "Volcano-man's Core",
+  "theme": "space",
+  "playerStart": {
+    "x": 2,
+    "y": 13
+  },
+  "legend": {
+    "#": "solid",
+    "=": "oneway",
+    "^": "spike",
+    "S": "spring"
+  },
+  "hint": "Aim with arrows / WASD and press C or K to throw Space Rocks. Numpad 8/2 aim up or down without jumping. Dodge magma balls!",
+  "briefing": {
+    "objective": "Defeat Volcano-man, then enter the final portal that unlocks.",
+    "steps": [
+      "The portal stays locked until Volcano-man is defeated.",
+      "Aim with arrows / WASD while pressing C or K to hurl Space Rocks at him from any direction. Numpad 8/2 aim straight up/down without jumping. It takes 8 hits.",
+      "Dodge his magma balls: each one that hits costs you 1 heart.",
+      "If you lose all your hearts, you restart from your checkpoint and he heals fully."
+    ],
+    "tips": [
+      "Rocks respawn after a few seconds. Grab the next one while you dodge.",
+      "Face Volcano-man before firing so the rock flies towards him."
+    ]
+  },
+  "map": [
+    "..........................................................................",
+    "..........................................................................",
+    "..........................................................................",
+    "..........................................................................",
+    "..........................................................................",
+    ".....................====.................................................",
+    "..........................................................................",
+    "...............===........................................................",
+    "..........................................................................",
+    ".............==...........................====...............====.........",
+    "..........................................................................",
+    ".........====.............................................................",
+    "..................................................====............====....",
+    "..........................................................................",
+    "...........S..............................................................",
+    "###################################...####################################",
+    "###################################...####################################"
+  ],
+  "objects": [
+    {
+      "type": "npc.oldMan",
+      "x": 5,
+      "y": 14,
+      "name": "Elder",
+      "lines": [
+        "Volcano-man holds the final spark of destruction!",
+        "Hurl 8 space rocks with C or K to restore our village!"
+      ]
+    },
+    {
+      "type": "coin",
+      "x": 10,
+      "y": 10
+    },
+    {
+      "type": "coin",
+      "x": 11,
+      "y": 10
+    },
+    {
+      "type": "coin",
+      "x": 16,
+      "y": 6
+    },
+    {
+      "type": "coin",
+      "x": 17,
+      "y": 6
+    },
+    {
+      "type": "coin",
+      "x": 26,
+      "y": 14
+    },
+    {
+      "type": "coin",
+      "x": 27,
+      "y": 14
+    },
+    {
+      "type": "coin",
+      "x": 43,
+      "y": 8
+    },
+    {
+      "type": "coin",
+      "x": 44,
+      "y": 8
+    },
+    {
+      "type": "coin",
+      "x": 58,
+      "y": 8
+    },
+    {
+      "type": "coin",
+      "x": 59,
+      "y": 8
+    },
+    {
+      "type": "diamond",
+      "x": 22,
+      "y": 4
+    },
+    {
+      "type": "checkpoint",
+      "x": 40,
+      "y": 14,
+      "id": "2-2-cp1"
+    },
+    {
+      "type": "spaceRock",
+      "x": 14,
+      "y": 14
+    },
+    {
+      "type": "spaceRock",
+      "x": 46,
+      "y": 14
+    },
+    {
+      "type": "spaceRock",
+      "x": 54,
+      "y": 14
+    },
+    {
+      "type": "spaceRock",
+      "x": 64,
+      "y": 14
+    },
+    {
+      "type": "enemy.voidDrone",
+      "x": 22,
+      "y": 12
+    },
+    {
+      "type": "enemy.voidDrone",
+      "x": 31,
+      "y": 12
+    },
+    {
+      "type": "boss.volcanoMan",
+      "x": 62,
+      "y": 13
+    },
+    {
+      "type": "enemy.voidDrone",
+      "x": 12,
+      "y": 10
+    },
+    {
+      "type": "enemy.voidDrone",
+      "x": 18,
+      "y": 8
+    },
+    {
+      "type": "enemy.voidDrone",
+      "x": 27,
+      "y": 11
+    },
+    {
+      "type": "enemy.voidDrone",
+      "x": 36,
+      "y": 10
+    },
+    {
+      "type": "enemy.voidDrone",
+      "x": 43,
+      "y": 8
+    },
+    {
+      "type": "enemy.voidDrone",
+      "x": 49,
+      "y": 11
+    },
+    {
+      "type": "enemy.voidDrone",
+      "x": 56,
+      "y": 9
+    },
+    {
+      "type": "enemy.voidDrone",
+      "x": 67,
+      "y": 10
+    },
+    {
+      "type": "spaceRock",
+      "x": 8,
+      "y": 14
+    },
+    {
+      "type": "spaceRock",
+      "x": 20,
+      "y": 14
+    },
+    {
+      "type": "spaceRock",
+      "x": 30,
+      "y": 14
+    },
+    {
+      "type": "spaceRock",
+      "x": 43,
+      "y": 14
+    },
+    {
+      "type": "checkpoint",
+      "x": 52,
+      "y": 14,
+      "id": "2-2-cp2"
+    },
+    {
+      "type": "goal",
+      "x": 71,
+      "y": 14
+    }
+  ]
+}
